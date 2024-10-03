@@ -16,7 +16,9 @@ npx supabase migration up
 
 ```
 
-## Subir cambios a la DB - PREVIO SE DEBE ASEGURAR TENER LA DB ACTUALIZADA
+## Subir cambios a la DB
+
+_PREVIO SE DEBE ASEGURAR TENER LA DB ACTUALIZADA_
 
 Esto actualiza nuestra base de datos local igualandola con la de producción, pero mantiene los cambios que hayamos realizado en local.
 
